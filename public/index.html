@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Il mio test Node.js</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; background: #f4f4f9; }
+        button { padding: 10px 20px; font-size: 18px; cursor: pointer; background: #0070f3; color: white; border: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Il mio sito su Debian pronto per Vercel!</h1>
+    <button id="bottone">Chiama il Backend</button>
+    <h2 id="risposta" style="color: #ff0080; margin-top: 20px;"></h2>
+
+    <script>
+        document.getElementById('bottone').addEventListener('click', async () => {
+            const res = await fetch('/api/saluto');
+            const data = await res.json();
+            document.getElementById('risposta').innerText = data.messaggio;
+        });
+    </script>
+</body>
+</html>
