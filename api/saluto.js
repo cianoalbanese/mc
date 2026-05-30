@@ -1,3 +1,3 @@
 export default function handler(req, res) {
-    res.status(200).json({ messaggio: "Ciao da Node.js locale! Funziono al 100%!" });
+   res.status(200).json({ messaggio: "Risposta modificata dal server locale! Funziona ancora!" });
 }
